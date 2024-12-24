@@ -5,6 +5,7 @@ This will be the repository where I learn how to use HTML, CSS, and JavaScript t
 While making this website, I plan on having a home page, a page about me, links to other accounts of mine, as well as animations and videos to make it look nicer. 
 
 ## Pages
-This will be a list of each page and what each one contains/links to:
+Each page that is made will have it's own wiki page where the content of the page as well as where it links to will be displayed.
 
-Home:
+## Link:
+https://loganclingner-2947.web.app
