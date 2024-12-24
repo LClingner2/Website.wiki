@@ -1,0 +1,1 @@
+On this page, I currently only have some text that says, "My name is Logan Clingner and I am a senior at the University of Iowa. I am majoring in Computer Science and Engineering." under an About Me: header. There are not currently any links to other pages or outside places either.
