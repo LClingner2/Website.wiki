@@ -1,0 +1,3 @@
+For this session, all I did was get the Firebase project set up and initialized, as well as create a simple page that displayed some text to make sure the site was up. I plan on using these tutorials for a bit, to help me understand the basics of all of this: https://www.w3schools.com/html/
+
+Moving forward, I hope to get more of a home page done, and maybe get some links to my other accounts, just to see how it works.
