@@ -1,0 +1,1 @@
+Got busy with life and school, so going to call Session 3 the last seven months, starting making a page about the cats with pictures of them. Uploading the pictures was something I had experience with already, but was not expecting to have the scale of the images be a problem. Going to be the first thing I fix now, and then trying to design an actual homepage during Session 4.
